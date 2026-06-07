@@ -1,0 +1,21 @@
+{
+  "name": "tutorial-4-udemy-vue-crud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "axios": "^1.6.0",
+    "json-server": "^0.17.4",
+    "vite": "^5.0.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {}
+}
